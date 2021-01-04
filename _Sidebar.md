@@ -3,5 +3,5 @@
 ID/GUIDs
 ---
 
-  - [[Item IDs]]
-  - [[Recipe IDs]]
+  - [[Item Ids]]
+  - [[Recipe Ids]]
