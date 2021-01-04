@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Mod List]]
 
 ID/GUIDs
 ---
