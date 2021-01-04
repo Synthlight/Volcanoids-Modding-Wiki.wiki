@@ -1,4 +1,4 @@
-Item Name | AssetId (GUID)
+Name | AssetId (GUID)
 --- | ---
 Advanced Explosives | 49e4b97fd5b3e7c40b8702fb1a662ed9
 Advanced tracks parts | ee866e83908cae24994ce5c17656a6d8
