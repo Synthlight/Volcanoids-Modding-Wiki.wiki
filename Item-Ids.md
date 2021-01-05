@@ -1,6 +1,8 @@
 For Volcanoids v1.24.348.0
 ---
 
+Note: Items have both a `name` and a `Name`. The names here are from the `name` field.
+
 Name | AssetId (GUID)
 --- | ---
 AdvancedExplosivesSchematic | 49e4b97fd5b3e7c40b8702fb1a662ed9
