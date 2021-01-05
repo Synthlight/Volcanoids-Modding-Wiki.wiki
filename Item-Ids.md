@@ -1,7 +1,7 @@
 For Volcanoids v1.24.348.0
 ---
 
-Note: Items have both a `name` and a `Name`. The names here are from the `name` field.
+Note: `ItemDefinition` has both `name` and `Name` fields. The names here are from the `name` field.
 
 Name | AssetId (GUID)
 --- | ---
