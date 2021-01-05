@@ -1,3 +1,6 @@
+For Volcanoids v1.24.348.0
+---
+
 Recipe Name | Production Time (s)
 --- | ---
 GatlingAmmoRecipe | 20
