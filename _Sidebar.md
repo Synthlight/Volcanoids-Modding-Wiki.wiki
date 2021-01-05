@@ -6,3 +6,8 @@ ID/GUIDs
 
   - [[Item Ids]]
   - [[Recipe Ids]]
+
+Item/Recipe Info
+---
+
+  - [[Recipe Production Times]]
