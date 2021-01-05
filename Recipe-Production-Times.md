@@ -1,4 +1,4 @@
-Recipe Name | Production Time
+Recipe Name | Production Time (s)
 --- | ---
 GatlingAmmoRecipe | 20
 GatlingTurretAmmoRecipe | 2
