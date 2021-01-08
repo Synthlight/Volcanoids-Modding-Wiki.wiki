@@ -11,5 +11,5 @@ ID/GUIDs
 Item/Recipe Info
 ---
 
-  - [[Recipe Production Times]]
   - [[Item Stack Sizes]]
+  - [[Recipe Production Times]]
