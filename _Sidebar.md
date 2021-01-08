@@ -12,3 +12,4 @@ Item/Recipe Info
 ---
 
   - [[Recipe Production Times]]
+  - [[Item Stack Sizes]]
