@@ -6,5 +6,5 @@
   - "Adds a fourth, fifth and sixth tier core/drill/hull/engine" (along with other higher tier stuff). And keeps cogs spawning post-game.
 * [GMod](https://github.com/Synthlight/Volcanoids-GMod)
   - Configurable multipliers for various Volc things. (e.g. core slots, segment limit, power/s)
-* [Questing Update](https://github.com/MelodicAlbuild/QuestingUpdate)
+* [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
   - A Mod that rethinks progression in Volcanoids.
