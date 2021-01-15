@@ -1,4 +1,4 @@
-For Volcanoids v1.24.353.0
+For Volcanoids v1.24.455.0
 ---
 
 Name | AssetId (GUID)
@@ -57,9 +57,9 @@ StatsPanelMediumSystem | 48d0935f09556884fa316d94ca00be36
 StatsPanelSmallCore | 160a4eb9bedfae841a3df84aaff9ec29
 StatsPanelSmallFactory | cb7f84ebdc80e834dbbedb38851af64a
 StatsPanelSmallSystem | 550c35b99061b8b4aaf7bccae8f50cf2
-TurretModule | 3bf96763d5dfb564aad936a087cb614e
 TurretModuleGatling | 4b17c7bc9d6c2ee46b7807292f26b432
 TurretModuleMortar | a2a0d7a9fab7dee4f8b2f7a6d0912b5a
+TurretModulePistol | 3bf96763d5dfb564aad936a087cb614e
 TurretModuleShotgun | 6dcf6c5ca3b8f1741af35a4011cdaa1e
 TurretModuleSMG | 4912009609358ea46bc2ceac554045e6
 TurretModuleSniper | b40d3f9773a3a014c9ce1801b2696538
