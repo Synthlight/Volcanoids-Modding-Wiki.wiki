@@ -1,4 +1,4 @@
-For Volcanoids v1.24.353.0
+For Volcanoids v1.24.455.0
 ---
 
 Note: `ItemDefinition` has both `name` and `Name` fields. The names here are from the `name` field.
@@ -251,9 +251,9 @@ TracksT2_Modified | e1b4ffe7c3b0fe44db9d60f68b2a6340 | TrainTracksItemDefinition
 TracksT3_Improved | 3d937f4e86280e1428510afd3dd70104 | TrainTracksItemDefinition
 TracksT4_Advanced | c83d9a64b6f93f24b90578a3161f8df6 | TrainTracksItemDefinition
 TurretAmmo | f46cdfb659dd5f3428f5a1c9c1fe7d32 | AmmoDefinition
-TurretModule | 3bf96763d5dfb564aad936a087cb614e | ItemDefinition
 TurretModuleGatling | 4b17c7bc9d6c2ee46b7807292f26b432 | ItemDefinition
 TurretModuleMortar | a2a0d7a9fab7dee4f8b2f7a6d0912b5a | ItemDefinition
+TurretModulePistol | 3bf96763d5dfb564aad936a087cb614e | ItemDefinition
 TurretModuleShotgun | 6dcf6c5ca3b8f1741af35a4011cdaa1e | ItemDefinition
 TurretModuleSMG | 4912009609358ea46bc2ceac554045e6 | ItemDefinition
 TurretModuleSniper | b40d3f9773a3a014c9ce1801b2696538 | ItemDefinition
