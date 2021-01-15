@@ -1,7 +1,7 @@
-For Volcanoids v1.24.348.0
+For Volcanoids v1.24.455.0
 ---
 
-Recipe Name | Production Time (s)
+Name | Production Time (s)
 --- | ---
 AdvancedExplosivesSchematicRecipe | 15
 AlloyT1Recipe | 2
@@ -170,10 +170,10 @@ EngineUpgrade3Recipe | 600
 ExplosiveRecipe | 20
 ExplosiveRecipeScrap | 2
 GatlingAmmoRecipe | 20
-GatlingRecipe | 45
 GatlingTurretAmmoRecipe | 2
 GatlingTurretAmmoScrapRecipe | 2
 GatlingTurretModuleRecipe | 10
+GatlingWeaponRecipe | 45
 GrenadeRecipe | 5
 GrenadeScrapRecipe | 2
 HackingToolRecipe | 20
@@ -226,10 +226,10 @@ ModuleRepairKitRecipe | 1
 ModuleRepairKitWorktableRecipe | 1
 MortarGrenadeHERecipe | 20
 MortarGrenadeRecipe | 6
-MortarRecipe | 15
 MortarTurretAmmoRecipe | 2
 MortarTurretAmmoScrapRecipe | 2
 MortarTurretModuleRecipe | 10
+MortarWeaponRecipe | 15
 Parts_DrillT2_Hardened_RecipeScrap | 2
 Parts_DrillT3_Corundum_RecipeScrap | 2
 Parts_DrillT4_Diamond_RecipeScrap | 2
@@ -326,8 +326,8 @@ RevolverExplosiveAmmoRecipe | 20
 RevolverExplosiveAmmoScrapRecipe | 2
 RevolverHighPowerAmmoRecipe | 6
 RevolverHighPowerAmmoScrapRecipe | 2
-RevolverRecipe | 5
 RevolverTurretModuleRecipe | 10
+RevolverWeaponRecipe | 5
 RevolverWorktableRecipe | 10
 ScrapStationRecipe | 5
 ScrapStationScrapRecipe | 2
@@ -340,25 +340,27 @@ ShotgunApSlugsRecipe | 20
 ShotgunApSlugsScrapRecipe | 2
 ShotgunBuckshotRecipe | 2
 ShotgunBuckshotScrapRecipe | 2
-ShotgunRecipe | 5
 ShotgunSlugsRecipe | 6
 ShotgunSlugsScrapRecipe | 2
 ShotgunTurretAmmoRecipe | 2
 ShotgunTurretAmmoScrapRecipe | 2
 ShotgunTurretModuleRecipe | 80
+ShotgunWeaponRecipe | 5
 SimpleExplosivesSchematicRecipe | 15
 SMGAmmoRecipe | 2
 SMGAmmoRecipeT2 | 2
-SMGRecipe | 15
+SMGT2AmmoScrapRecipe | 2
 SMGTurretAmmoRecipe | 2
 SMGTurretAmmoScrapRecipe | 2
 SMGTurretModuleRecipe | 10
+SMGWeaponRecipe | 15
 SniperAmmoRecipe | 2
 SniperAmmoRecipeT2 | 2
-SniperRecipe | 45
+SniperT2AmmoScrapRecipe | 2
 SniperTurretAmmoRecipe | 2
 SniperTurretAmmoScrapRecipe | 2
 SniperTurretModuleRecipe | 10
+SniperWeaponRecipe | 45
 StarterStructuresSchematicRecipe | 60
 StatsPanelLargeRecipe | 45
 StatsPanelLargeRecipeScrap | 2
@@ -398,7 +400,12 @@ TracksUpgrade3Recipe | 600
 TracksUpgrade4Recipe | 800
 TurretAmmoRecipe | 2
 TurretAmmoScrapRecipe | 2
-TurretModuleT1ScrapRecipe | 2
+TurretGatlingModuleScrapRecipe | 2
+TurretMortarModuleScrapRecipe | 2
+TurretPistolModuleScrapRecipe | 2
+TurretShotgunModuleScrapRecipe | 2
+TurretSMGModuleScrapRecipe | 2
+TurretSniperModuleScrapRecipe | 2
 UpgradeAdvancedProduction2Recipe | 480
 UpgradeAdvancedRefinery2Recipe | 480
 UpgradeAdvancedResearch2Recipe | 480
