@@ -6,5 +6,7 @@
   - "Adds fourth/fifth/sixth tier core/drill/hull/engine" (along with other higher tier stuff). Keeps cogs spawning post-game.
 * [GMod](https://github.com/Synthlight/Volcanoids-GMod)
   - Configurable multipliers for various Volc things. (e.g. core slots, segment limit, power/s)
-* [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate)) ([Website](https://melodicalbuild.me/mods/questing))
-  - A Mod that rethinks progression in Volcanoids.
+* [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
+  - A Mod that redoes the tech tree and questing for Volcanoids.
+* [Magmateers](https://melodicalbuild.me/mods/magmateers) ([GitHub](https://github.com/MelodicAlbuild/Magmateers))
+  - The Unlocked Version of Magmateers that builds a whole new system of progression into Volcanoids.
