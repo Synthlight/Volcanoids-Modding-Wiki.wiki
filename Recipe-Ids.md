@@ -1,4 +1,4 @@
-For Volcanoids v1.24.348.0
+For Volcanoids v1.24.455.0
 ---
 
 Name | Info
@@ -170,10 +170,10 @@ EngineUpgrade3Recipe | <ul><li>AssetId: a7291f06bf9ccb344b0211c4a3dfb44f</li><li
 ExplosiveRecipe | <ul><li>AssetId: f8c1113ab1dddc94f901a5830c13f271</li><li>Output Item:<ul><li>Name: Explosive</li><li>AssetId: 3b65509dc93e8bf4cbfb39454080f4f6</li></ul></li></ul>
 ExplosiveRecipeScrap | <ul><li>AssetId: 5ed4c73da4eb16246a95d748b0a2cfd5</li><li>Output Item:<ul><li>Name: CrystalIngot</li><li>AssetId: 63e5ebe76f201c549b93e73a3be1044a</li></ul></li></ul>
 GatlingAmmoRecipe | <ul><li>AssetId: f77cb6d84f04f6548bbd0a81b214ad33</li><li>Output Item:<ul><li>Name: GatlingAmmo</li><li>AssetId: 0c215781eafd06a4ead9810f8800e13a</li></ul></li></ul>
-GatlingRecipe | <ul><li>AssetId: e97238f58a7ac1c42b1a024dc3ef95ad</li><li>Output Item:<ul><li>Name: Gatling</li><li>AssetId: 0670120db8e3ade4ba19a1928b19ce3d</li></ul></li></ul>
 GatlingTurretAmmoRecipe | <ul><li>AssetId: 6b718be3f94671747ad5055cbaf84e29</li><li>Output Item:<ul><li>Name: GatlingTurretAmmo</li><li>AssetId: 68125db51cd1b714d8cd8f1dd1e1d374</li></ul></li></ul>
 GatlingTurretAmmoScrapRecipe | <ul><li>AssetId: cfbebd469e8419e40aadcb9909cdf59f</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 GatlingTurretModuleRecipe | <ul><li>AssetId: 889f8bbd858dd524c897b1ff9aaac01b</li><li>Output Item:<ul><li>Name: TurretModuleGatling</li><li>AssetId: 4b17c7bc9d6c2ee46b7807292f26b432</li></ul></li></ul>
+GatlingWeaponRecipe | <ul><li>AssetId: e97238f58a7ac1c42b1a024dc3ef95ad</li><li>Output Item:<ul><li>Name: Gatling</li><li>AssetId: 0670120db8e3ade4ba19a1928b19ce3d</li></ul></li></ul>
 GrenadeRecipe | <ul><li>AssetId: 6adf7db7ac681c64c849f7ba0fcce1a3</li><li>Output Item:<ul><li>Name: Grenade</li><li>AssetId: 850bf93472186b54d8ebfd87223989db</li></ul></li></ul>
 GrenadeScrapRecipe | <ul><li>AssetId: 240b162f892f2e34e8fd5c33309169a8</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 HackingToolRecipe | <ul><li>AssetId: 1058e33111836f748a5a9317470b1998</li><li>Output Item:<ul><li>Name: HackingTool</li><li>AssetId: a8be95e4cba7ba844821734d0780d719</li></ul></li></ul>
@@ -226,10 +226,10 @@ ModuleRepairKitRecipe | <ul><li>AssetId: 8effb6ef92a2a314eb1a0d11eedeedef</li><l
 ModuleRepairKitWorktableRecipe | <ul><li>AssetId: 98c58171d3340754089e5dccc7bdb8af</li><li>Output Item:<ul><li>Name: ModuleRepairKit</li><li>AssetId: 1bf6d40a49d9e2148a2d2389a768f15f</li></ul></li></ul>
 MortarGrenadeHERecipe | <ul><li>AssetId: 8364f4bcc56047640b5d123697a3588c</li><li>Output Item:<ul><li>Name: MortarGrenadeHE</li><li>AssetId: 57337a97eb81c7f4ab9f355ddc0d8fdc</li></ul></li></ul>
 MortarGrenadeRecipe | <ul><li>AssetId: 64b37da699dd95546b0422b3d20126b1</li><li>Output Item:<ul><li>Name: MortarGrenade</li><li>AssetId: 721881fe35216b3468df695b3d23acda</li></ul></li></ul>
-MortarRecipe | <ul><li>AssetId: 250ebde2819a4c74ca72d02669abc408</li><li>Output Item:<ul><li>Name: Mortar</li><li>AssetId: da137d36a12c54e46b3a132180b98bb1</li></ul></li></ul>
 MortarTurretAmmoRecipe | <ul><li>AssetId: 3c462911470fa8c43996be83b6fa8e0d</li><li>Output Item:<ul><li>Name: MortarTurretAmmo</li><li>AssetId: 6af41273ef98e88499f8a7d4e71430c6</li></ul></li></ul>
 MortarTurretAmmoScrapRecipe | <ul><li>AssetId: 7c72df18c2ac8254d9c0394d7d9c9946</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 MortarTurretModuleRecipe | <ul><li>AssetId: e6b56d32752f619469f03446c6fb1b3b</li><li>Output Item:<ul><li>Name: TurretModuleMortar</li><li>AssetId: a2a0d7a9fab7dee4f8b2f7a6d0912b5a</li></ul></li></ul>
+MortarWeaponRecipe | <ul><li>AssetId: 250ebde2819a4c74ca72d02669abc408</li><li>Output Item:<ul><li>Name: Mortar</li><li>AssetId: da137d36a12c54e46b3a132180b98bb1</li></ul></li></ul>
 Parts_DrillT2_Hardened_RecipeScrap | <ul><li>AssetId: 41c66c7f758a12447880ffe658d29338</li><li>Output Item:<ul><li>Name: SulfurPowder</li><li>AssetId: 156562c6e6475dd4eb885291a4662a6f</li></ul></li></ul>
 Parts_DrillT3_Corundum_RecipeScrap | <ul><li>AssetId: db30fe065797e4f4cbf76e429a00f56c</li><li>Output Item:<ul><li>Name: CrystalIngot</li><li>AssetId: 63e5ebe76f201c549b93e73a3be1044a</li></ul></li></ul>
 Parts_DrillT4_Diamond_RecipeScrap | <ul><li>AssetId: 82a67ab0dadac014ab4239627f8f4178</li><li>Output Item:<ul><li>Name: DiamondIngot</li><li>AssetId: 7ba2d6c7d6bf2eb41b9732aa1b8f2396</li></ul></li></ul>
@@ -326,8 +326,8 @@ RevolverExplosiveAmmoRecipe | <ul><li>AssetId: 080a76b126517de4ebc1f7b265d1b5f5<
 RevolverExplosiveAmmoScrapRecipe | <ul><li>AssetId: 51c9b0786fd6ce045a4aa4c1ddc50842</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 RevolverHighPowerAmmoRecipe | <ul><li>AssetId: 16a1856a5d53e3d46ab9f37b8352c4b0</li><li>Output Item:<ul><li>Name: RevolverHighPowerAmmo</li><li>AssetId: 55468dc2f73c108439216ba9093c549e</li></ul></li></ul>
 RevolverHighPowerAmmoScrapRecipe | <ul><li>AssetId: cad729b42b3168b4d98f8a2325f0564d</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
-RevolverRecipe | <ul><li>AssetId: e79b6aee5334e5a4dad56a1dd7f7dfd0</li><li>Output Item:<ul><li>Name: Revolver</li><li>AssetId: e29b47f8c6c51304fa6a6de445d0990d</li></ul></li></ul>
-RevolverTurretModuleRecipe | <ul><li>AssetId: a1ef1f7beb593f34f9b2113808c2b38a</li><li>Output Item:<ul><li>Name: TurretModule</li><li>AssetId: 3bf96763d5dfb564aad936a087cb614e</li></ul></li></ul>
+RevolverTurretModuleRecipe | <ul><li>AssetId: a1ef1f7beb593f34f9b2113808c2b38a</li><li>Output Item:<ul><li>Name: TurretModulePistol</li><li>AssetId: 3bf96763d5dfb564aad936a087cb614e</li></ul></li></ul>
+RevolverWeaponRecipe | <ul><li>AssetId: e79b6aee5334e5a4dad56a1dd7f7dfd0</li><li>Output Item:<ul><li>Name: Revolver</li><li>AssetId: e29b47f8c6c51304fa6a6de445d0990d</li></ul></li></ul>
 RevolverWorktableRecipe | <ul><li>AssetId: 9d9edf90410d32045a8ab29f64c2c534</li><li>Output Item:<ul><li>Name: Revolver</li><li>AssetId: e29b47f8c6c51304fa6a6de445d0990d</li></ul></li></ul>
 ScrapStationRecipe | <ul><li>AssetId: 77a91ec081e2c0d468e5c89332aa5d79</li><li>Output Item:<ul><li>Name: ScrapStation</li><li>AssetId: a28879ce9c7caab40a38781abb6af9ae</li></ul></li></ul>
 ScrapStationScrapRecipe | <ul><li>AssetId: 8844180b12339384abba5c55853f871d</li><li>Output Item:<ul><li>Name: SulfurPowder</li><li>AssetId: 156562c6e6475dd4eb885291a4662a6f</li></ul></li></ul>
@@ -340,25 +340,27 @@ ShotgunApSlugsRecipe | <ul><li>AssetId: 0d44ab46191eb3546b53354800a42fa9</li><li
 ShotgunApSlugsScrapRecipe | <ul><li>AssetId: 565b63f60025e814aa159659a480ac9a</li><li>Output Item:<ul><li>Name: DiamondIngot</li><li>AssetId: 7ba2d6c7d6bf2eb41b9732aa1b8f2396</li></ul></li></ul>
 ShotgunBuckshotRecipe | <ul><li>AssetId: 50752f02601e3524d98a8aef3549637b</li><li>Output Item:<ul><li>Name: ShotgunBuckshot</li><li>AssetId: c7b01a0232ae53e478f0b4b92031c416</li></ul></li></ul>
 ShotgunBuckshotScrapRecipe | <ul><li>AssetId: ea480d1eb7eddcd42ae22d7e609d1fa3</li><li>Output Item:<ul><li>Name: SulfurPowder</li><li>AssetId: 156562c6e6475dd4eb885291a4662a6f</li></ul></li></ul>
-ShotgunRecipe | <ul><li>AssetId: b0057c05e82556a46be6775b0330bda4</li><li>Output Item:<ul><li>Name: Shotgun</li><li>AssetId: 40870ff1f1c5f6648beabf356d296a5b</li></ul></li></ul>
 ShotgunSlugsRecipe | <ul><li>AssetId: 43387a226d4d36e488a7e1020b971a1c</li><li>Output Item:<ul><li>Name: ShotgunSlugs</li><li>AssetId: 84fdc501781979841a5e78d3a4bdfe03</li></ul></li></ul>
 ShotgunSlugsScrapRecipe | <ul><li>AssetId: 3ba66c251457a9d4997e40fbbdf75df4</li><li>Output Item:<ul><li>Name: CrystalIngot</li><li>AssetId: 63e5ebe76f201c549b93e73a3be1044a</li></ul></li></ul>
 ShotgunTurretAmmoRecipe | <ul><li>AssetId: cd011ed5a2c3da34ebff01697610ba7a</li><li>Output Item:<ul><li>Name: ShotgunTurretAmmo</li><li>AssetId: cdd3ca2c103709d4395f67d08bef56f9</li></ul></li></ul>
 ShotgunTurretAmmoScrapRecipe | <ul><li>AssetId: 106047581ead96840b400bb80c4a3d0f</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 ShotgunTurretModuleRecipe | <ul><li>AssetId: 5afbc859dfd82454da19126e548a3cef</li><li>Output Item:<ul><li>Name: TurretModuleShotgun</li><li>AssetId: 6dcf6c5ca3b8f1741af35a4011cdaa1e</li></ul></li></ul>
+ShotgunWeaponRecipe | <ul><li>AssetId: b0057c05e82556a46be6775b0330bda4</li><li>Output Item:<ul><li>Name: Shotgun</li><li>AssetId: 40870ff1f1c5f6648beabf356d296a5b</li></ul></li></ul>
 SimpleExplosivesSchematicRecipe | <ul><li>AssetId: 4aeca5bd6d3c0f74cac3c80eb37616f1</li><li>Output Item:<ul><li>Name: SimpleExplosivesSchematic</li><li>AssetId: 5f8cd9632a5663443927c5cf09c210d9</li></ul></li></ul>
 SMGAmmoRecipe | <ul><li>AssetId: 267963cd37fd4fe4b885e49562de26f9</li><li>Output Item:<ul><li>Name: SMGAmmo</li><li>AssetId: c7f58533040c3c646b6ea331e8dd0e76</li></ul></li></ul>
 SMGAmmoRecipeT2 | <ul><li>AssetId: dae5f120697774a49b0c46170330fd51</li><li>Output Item:<ul><li>Name: SMGAmmoT2</li><li>AssetId: 52c87180c4ed42c40903a92b40b127f5</li></ul></li></ul>
-SMGRecipe | <ul><li>AssetId: 2ea93222bad5a4846afd50d637210986</li><li>Output Item:<ul><li>Name: SMG</li><li>AssetId: 96048d612ab1ea246b50745a12b9b05e</li></ul></li></ul>
+SMGT2AmmoScrapRecipe | <ul><li>AssetId: bb5eb4c4155f18342a6af7e587eaa23d</li><li>Output Item:<ul><li>Name: DiamondIngot</li><li>AssetId: 7ba2d6c7d6bf2eb41b9732aa1b8f2396</li></ul></li></ul>
 SMGTurretAmmoRecipe | <ul><li>AssetId: 807a33cc348f9c04da71de90745245f0</li><li>Output Item:<ul><li>Name: SMGTurretAmmo</li><li>AssetId: 3bd794833a3c801498d50cb745f51734</li></ul></li></ul>
 SMGTurretAmmoScrapRecipe | <ul><li>AssetId: d4aecc0f1a146264393560cf6a20de34</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 SMGTurretModuleRecipe | <ul><li>AssetId: 12d43ec938cd1bb49874d68ce6fb83ba</li><li>Output Item:<ul><li>Name: TurretModuleSMG</li><li>AssetId: 4912009609358ea46bc2ceac554045e6</li></ul></li></ul>
+SMGWeaponRecipe | <ul><li>AssetId: 2ea93222bad5a4846afd50d637210986</li><li>Output Item:<ul><li>Name: SMG</li><li>AssetId: 96048d612ab1ea246b50745a12b9b05e</li></ul></li></ul>
 SniperAmmoRecipe | <ul><li>AssetId: 13ab19dc67baf0b4b9e702b51892669d</li><li>Output Item:<ul><li>Name: SniperAmmo</li><li>AssetId: ee1e9c8eb67fd2544982afda0ee6dcf2</li></ul></li></ul>
 SniperAmmoRecipeT2 | <ul><li>AssetId: f9246dda59056574fadd8a0551b25315</li><li>Output Item:<ul><li>Name: SniperAmmo</li><li>AssetId: ee1e9c8eb67fd2544982afda0ee6dcf2</li></ul></li></ul>
-SniperRecipe | <ul><li>AssetId: 9105c1e1c1562364c919a9c94bcbe1b9</li><li>Output Item:<ul><li>Name: Sniper</li><li>AssetId: 75416daac1a28094bb7b6d8f2d690c99</li></ul></li></ul>
+SniperT2AmmoScrapRecipe | <ul><li>AssetId: 3638975e98737a74da6ab96ac118c83e</li><li>Output Item:<ul><li>Name: DiamondIngot</li><li>AssetId: 7ba2d6c7d6bf2eb41b9732aa1b8f2396</li></ul></li></ul>
 SniperTurretAmmoRecipe | <ul><li>AssetId: b3933c0870c4f9846a83998850c3f794</li><li>Output Item:<ul><li>Name: SniperTurretAmmo</li><li>AssetId: 66a6ec9baa4d140438c316b93c639a72</li></ul></li></ul>
 SniperTurretAmmoScrapRecipe | <ul><li>AssetId: edc12a53d5e661b44bfbed9160d8b79e</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
 SniperTurretModuleRecipe | <ul><li>AssetId: 1c92153aa0ec76945834a7e4c68ee636</li><li>Output Item:<ul><li>Name: TurretModuleSniper</li><li>AssetId: b40d3f9773a3a014c9ce1801b2696538</li></ul></li></ul>
+SniperWeaponRecipe | <ul><li>AssetId: 9105c1e1c1562364c919a9c94bcbe1b9</li><li>Output Item:<ul><li>Name: Sniper</li><li>AssetId: 75416daac1a28094bb7b6d8f2d690c99</li></ul></li></ul>
 StarterStructuresSchematicRecipe | <ul><li>AssetId: 2cc5607fa7024f0409970c39ae102f9e</li><li>Output Item:<ul><li>Name: StarterStructuresSchematic</li><li>AssetId: 2bfc828dc9788d645a221a53dbd4e1b8</li></ul></li></ul>
 StatsPanelLargeRecipe | <ul><li>AssetId: d0ccc1d59ec1c3945856385d94b0e705</li><li>Output Item:<ul><li>Name: StatsPanelLarge</li><li>AssetId: 2e1f935fcfac51d4a9246f8a0b54438e</li></ul></li></ul>
 StatsPanelLargeRecipeScrap | <ul><li>AssetId: 298793996c657994c92c08f6ac421004</li><li>Output Item:<ul><li>Name: TitaniumIngot</li><li>AssetId: c3d1b45a69512824fbade5378c5a4a52</li></ul></li></ul>
@@ -398,7 +400,12 @@ TracksUpgrade3Recipe | <ul><li>AssetId: 3a8e433519c52cf44ab56ef61586ba16</li><li
 TracksUpgrade4Recipe | <ul><li>AssetId: 2779094281c1501418b5b55c80fcf93a</li><li>Output Item:<ul><li>Name: TracksT4_Advanced</li><li>AssetId: c83d9a64b6f93f24b90578a3161f8df6</li></ul></li></ul>
 TurretAmmoRecipe | <ul><li>AssetId: 38597476d9c76a34180870072a583d34</li><li>Output Item:<ul><li>Name: TurretAmmo</li><li>AssetId: f46cdfb659dd5f3428f5a1c9c1fe7d32</li></ul></li></ul>
 TurretAmmoScrapRecipe | <ul><li>AssetId: c174e895ef0efaf48a6fdb59b8f67b46</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
-TurretModuleT1ScrapRecipe | <ul><li>AssetId: f75b376d24697b44e9e2fef810409cf5</li><li>Output Item:<ul><li>Name: CopperIngot</li><li>AssetId: 9386d447191c7aa4fa913943abd75481</li></ul></li></ul>
+TurretGatlingModuleScrapRecipe | <ul><li>AssetId: a9e71876c6f9d6343809ab9e9ac7ae76</li><li>Output Item:<ul><li>Name: TitaniumIngot</li><li>AssetId: c3d1b45a69512824fbade5378c5a4a52</li></ul></li></ul>
+TurretMortarModuleScrapRecipe | <ul><li>AssetId: 3a6c329515aaca5439468347ec5ec0d0</li><li>Output Item:<ul><li>Name: IronIngot</li><li>AssetId: f74e4356dcd38b7418a666b63c0304b1</li></ul></li></ul>
+TurretPistolModuleScrapRecipe | <ul><li>AssetId: f75b376d24697b44e9e2fef810409cf5</li><li>Output Item:<ul><li>Name: CopperIngot</li><li>AssetId: 9386d447191c7aa4fa913943abd75481</li></ul></li></ul>
+TurretShotgunModuleScrapRecipe | <ul><li>AssetId: 97143d410bcf0da409ffe76d8c9c7450</li><li>Output Item:<ul><li>Name: CopperIngot</li><li>AssetId: 9386d447191c7aa4fa913943abd75481</li></ul></li></ul>
+TurretSMGModuleScrapRecipe | <ul><li>AssetId: 043a539a4aca7e342963bf33cba7bdf7</li><li>Output Item:<ul><li>Name: IronIngot</li><li>AssetId: f74e4356dcd38b7418a666b63c0304b1</li></ul></li></ul>
+TurretSniperModuleScrapRecipe | <ul><li>AssetId: 73102174cb4c84b4b9a7f54a6129bd98</li><li>Output Item:<ul><li>Name: TitaniumIngot</li><li>AssetId: c3d1b45a69512824fbade5378c5a4a52</li></ul></li></ul>
 UpgradeAdvancedProduction2Recipe | <ul><li>AssetId: 9d87709b3b7ec0849b5c33d8aac783bb</li><li>Output Item:<ul><li>Name: UpgradeAdvancedProduction</li><li>AssetId: c961d56fd4ca7c644abcb029eec8b993</li></ul></li></ul>
 UpgradeAdvancedRefinery2Recipe | <ul><li>AssetId: 643f60eb8e0c04f479468718bbe4fb7c</li><li>Output Item:<ul><li>Name: UpgradeAdvancedRefinery</li><li>AssetId: 2bd7b88db440ddf40b2032fc3843579b</li></ul></li></ul>
 UpgradeAdvancedResearch2Recipe | <ul><li>AssetId: d4b4100ed21027443862377cb9305233</li><li>Output Item:<ul><li>Name: UpgradeAdvancedResearch</li><li>AssetId: 159e6147774427e48944028e31867280</li></ul></li></ul>
