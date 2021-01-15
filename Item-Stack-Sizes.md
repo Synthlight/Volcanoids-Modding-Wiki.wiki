@@ -4,9 +4,9 @@ For Volcanoids v1.24.455.0
 Name | Stack Size
 --- | ---
 AdvancedExplosivesSchematic | 20
-AlloyT1Ingot | 300
-AlloyT2Ingot | 300
-AlloyT3Ingot | 300
+AlloyT1Ingot | 20
+AlloyT2Ingot | 20
+AlloyT3Ingot | 20
 ArmorkitCopper | 5
 ArmorkitIron | 5
 ArmorkitTitanium | 5
@@ -20,7 +20,7 @@ CargoModuleT1 | 5
 CargoModuleT2 | 5
 CargoModuleT3 | 5
 Chest | 5
-CoalOre | 300
+CoalOre | 20
 CoalPowerModuleT1 | 5
 CoalPowerModuleT2 | 5
 CoalPowerModuleT3 | 5
@@ -82,9 +82,9 @@ CopperFloor | 5
 CopperFloorDestroyed | 5
 CopperFloorHole | 5
 CopperGunComponents | 50
-CopperIngot | 300
+CopperIngot | 20
 CopperLadder | 5
-CopperOre | 150
+CopperOre | 10
 CopperPlates | 50
 CopperRadiator | 50
 CopperScrapMetal | 20
@@ -93,8 +93,8 @@ CopperWall | 5
 CopperWallDoor | 5
 CopperWindow | 5
 CopperWire | 50
-CrystalIngot | 300
-CrystalOre | 150
+CrystalIngot | 20
+CrystalOre | 10
 DestroyedModuleSide | 5
 DestroyedModuleTop | 5
 DestroyedProductionModuleT1 | 1000
@@ -108,8 +108,8 @@ DestroyedResearchModuleT2 | 1000
 DestroyedResearchModuleT3 | 1000
 Detonator | 5
 Dials | 50
-DiamondIngot | 300
-DiamondOre | 150
+DiamondIngot | 20
+DiamondOre | 10
 DoorModule | 5
 DrillshipBoiler | 1
 DrillT1_Copper | 1
@@ -148,8 +148,8 @@ IronBolts | 50
 IronBulletCasings | 50
 IronFrame | 50
 IronGear | 50
-IronIngot | 300
-IronOre | 150
+IronIngot | 20
+IronOre | 10
 IronPlates | 50
 IronScrapMetal | 20
 IronTubes | 50
@@ -235,12 +235,12 @@ StatsPanelSmallCore | 5
 StatsPanelSmallFactory | 5
 StatsPanelSmallSystem | 5
 StorageDoor | 5
-SulfurOre | 150
-SulfurPowder | 300
+SulfurOre | 10
+SulfurPowder | 20
 TitaniumBolts | 50
 TitaniumBulletCasings | 50
-TitaniumIngot | 300
-TitaniumOre | 150
+TitaniumIngot | 20
+TitaniumOre | 10
 TitaniumPlates | 50
 TitaniumScrapMetal | 20
 TitaniumTubes | 50
