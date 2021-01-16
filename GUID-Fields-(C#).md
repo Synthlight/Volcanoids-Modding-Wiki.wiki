@@ -2,8 +2,8 @@ Table of Contents
 ---
 
 - [Item Id Fields](#Item-Id-Fields)
-- [Recipe Id Fields](#Recipe-Id-Fields)
 - [Module Id Fields](#Module-Id-Fields)
+- [Recipe Id Fields](#Recipe-Id-Fields)
 
 Item Id Fields:
 ---
