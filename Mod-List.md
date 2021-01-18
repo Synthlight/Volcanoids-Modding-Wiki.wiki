@@ -1,3 +1,5 @@
+[//]: <> (Keep alphabetical please.)
+
 * [Auto-Close-Doors](https://github.com/Synthlight/Volcanoids-Auto-Close-Doors)
   - Closes open doors after a delay.
 * [Auto-Sort](https://github.com/Synthlight/Volcanoids-Auto-Sort) ([Nexus](https://www.nexusmods.com/volcanoids/mods/3))
@@ -6,7 +8,7 @@
   - "Adds fourth/fifth/sixth tier core/drill/hull/engine" (along with other higher tier stuff). Keeps cogs spawning post-game.
 * [GMod](https://github.com/Synthlight/Volcanoids-GMod)
   - Configurable multipliers for various Volc things. (e.g. core slots, segment limit, power/s)
-* [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
-  - A Mod that redoes the tech tree and questing for Volcanoids.
 * [Magmateers](https://melodicalbuild.me/mods/magmateers) ([GitHub](https://github.com/MelodicAlbuild/Magmateers))
   - The Unlocked Version of The Questing Update that builds a whole new system of progression into Volcanoids.
+* [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
+  - A Mod that redoes the tech tree and questing for Volcanoids.
