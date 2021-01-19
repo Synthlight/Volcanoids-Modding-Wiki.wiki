@@ -3,6 +3,8 @@ Getting Started
 
 Steam Modding Guide: https://steamcommunity.com/sharedfiles/filedetails/?id=2227872311
 
+Making and adding content with Unity: https://steamcommunity.com/sharedfiles/filedetails/?id=2367464118
+
 
 Installing Mods:
 ---
