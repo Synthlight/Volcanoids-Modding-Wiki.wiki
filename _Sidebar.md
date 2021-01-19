@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Mod List]]
+- [[Artistic Design in Modding]]
 
 ID/GUIDs
 ---
