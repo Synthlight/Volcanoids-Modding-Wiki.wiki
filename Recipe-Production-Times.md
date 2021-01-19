@@ -1,4 +1,4 @@
-For Volcanoids v1.24.455.0
+For Volcanoids v1.24.471.0
 ---
 
 Name | Production Time (s)
@@ -172,7 +172,7 @@ ExplosiveRecipeScrap | 2
 GatlingAmmoRecipe | 20
 GatlingTurretAmmoRecipe | 2
 GatlingTurretAmmoScrapRecipe | 2
-GatlingTurretModuleRecipe | 10
+GatlingTurretModuleRecipe | 55
 GatlingWeaponRecipe | 45
 GrenadeRecipe | 5
 GrenadeScrapRecipe | 2
@@ -228,7 +228,7 @@ MortarGrenadeHERecipe | 20
 MortarGrenadeRecipe | 6
 MortarTurretAmmoRecipe | 2
 MortarTurretAmmoScrapRecipe | 2
-MortarTurretModuleRecipe | 10
+MortarTurretModuleRecipe | 25
 MortarWeaponRecipe | 15
 Parts_DrillT2_Hardened_RecipeScrap | 2
 Parts_DrillT3_Corundum_RecipeScrap | 2
@@ -326,7 +326,7 @@ RevolverExplosiveAmmoRecipe | 20
 RevolverExplosiveAmmoScrapRecipe | 2
 RevolverHighPowerAmmoRecipe | 6
 RevolverHighPowerAmmoScrapRecipe | 2
-RevolverTurretModuleRecipe | 10
+RevolverTurretModuleRecipe | 15
 RevolverWeaponRecipe | 5
 RevolverWorktableRecipe | 10
 ScrapStationRecipe | 5
@@ -344,7 +344,7 @@ ShotgunSlugsRecipe | 6
 ShotgunSlugsScrapRecipe | 2
 ShotgunTurretAmmoRecipe | 2
 ShotgunTurretAmmoScrapRecipe | 2
-ShotgunTurretModuleRecipe | 80
+ShotgunTurretModuleRecipe | 85
 ShotgunWeaponRecipe | 5
 SimpleExplosivesSchematicRecipe | 15
 SMGAmmoRecipe | 2
@@ -352,14 +352,14 @@ SMGAmmoRecipeT2 | 2
 SMGT2AmmoScrapRecipe | 2
 SMGTurretAmmoRecipe | 2
 SMGTurretAmmoScrapRecipe | 2
-SMGTurretModuleRecipe | 10
+SMGTurretModuleRecipe | 25
 SMGWeaponRecipe | 15
 SniperAmmoRecipe | 2
 SniperAmmoRecipeT2 | 2
 SniperT2AmmoScrapRecipe | 2
 SniperTurretAmmoRecipe | 2
 SniperTurretAmmoScrapRecipe | 2
-SniperTurretModuleRecipe | 10
+SniperTurretModuleRecipe | 55
 SniperWeaponRecipe | 45
 StarterStructuresSchematicRecipe | 60
 StatsPanelLargeRecipe | 45
