@@ -5,6 +5,7 @@ Steam Modding Guide: https://steamcommunity.com/sharedfiles/filedetails/?id=2227
 
 Making and adding content with Unity: https://steamcommunity.com/sharedfiles/filedetails/?id=2367464118
 
+Designing and Modeling Content for Mods: https://github.com/Synthlight/Volcanoids-Modding-Wiki/wiki/Artistic-Design-in-Modding
 
 Installing Mods:
 ---
