@@ -1,4 +1,4 @@
-For Volcanoids v1.24.455.0
+For Volcanoids v1.24.471.0
 ---
 
 Name | Info
@@ -355,7 +355,7 @@ SMGTurretAmmoScrapRecipe | <ul><li>AssetId: d4aecc0f1a146264393560cf6a20de34</li
 SMGTurretModuleRecipe | <ul><li>AssetId: 12d43ec938cd1bb49874d68ce6fb83ba</li><li>Output Item:<ul><li>Name: TurretModuleSMG</li><li>AssetId: 4912009609358ea46bc2ceac554045e6</li></ul></li></ul>
 SMGWeaponRecipe | <ul><li>AssetId: 2ea93222bad5a4846afd50d637210986</li><li>Output Item:<ul><li>Name: SMG</li><li>AssetId: 96048d612ab1ea246b50745a12b9b05e</li></ul></li></ul>
 SniperAmmoRecipe | <ul><li>AssetId: 13ab19dc67baf0b4b9e702b51892669d</li><li>Output Item:<ul><li>Name: SniperAmmo</li><li>AssetId: ee1e9c8eb67fd2544982afda0ee6dcf2</li></ul></li></ul>
-SniperAmmoRecipeT2 | <ul><li>AssetId: f9246dda59056574fadd8a0551b25315</li><li>Output Item:<ul><li>Name: SniperAmmo</li><li>AssetId: ee1e9c8eb67fd2544982afda0ee6dcf2</li></ul></li></ul>
+SniperAmmoRecipeT2 | <ul><li>AssetId: f9246dda59056574fadd8a0551b25315</li><li>Output Item:<ul><li>Name: SniperAmmoT2</li><li>AssetId: b24d9fd34202ae94abd0448b6d05516d</li></ul></li></ul>
 SniperT2AmmoScrapRecipe | <ul><li>AssetId: 3638975e98737a74da6ab96ac118c83e</li><li>Output Item:<ul><li>Name: DiamondIngot</li><li>AssetId: 7ba2d6c7d6bf2eb41b9732aa1b8f2396</li></ul></li></ul>
 SniperTurretAmmoRecipe | <ul><li>AssetId: b3933c0870c4f9846a83998850c3f794</li><li>Output Item:<ul><li>Name: SniperTurretAmmo</li><li>AssetId: 66a6ec9baa4d140438c316b93c639a72</li></ul></li></ul>
 SniperTurretAmmoScrapRecipe | <ul><li>AssetId: edc12a53d5e661b44bfbed9160d8b79e</li><li>Output Item:<ul><li>Name: BlackPowder</li><li>AssetId: d328101fb2c64b44fbb0e2748a64a037</li></ul></li></ul>
