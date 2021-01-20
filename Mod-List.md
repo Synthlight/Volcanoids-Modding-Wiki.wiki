@@ -12,3 +12,5 @@
   - The Unlocked Version of The Questing Update that builds a whole new system of progression into Volcanoids.
 * [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
   - A Mod that redoes the tech tree and questing for Volcanoids.
+* [Half Production Time](https://github.com/christheboss894/HalfProductionTime)
+  - A mod that halves all item production times
