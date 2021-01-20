@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-* [Questing Update](https://github.com/MelodicAlbuild/QuestingUpdate)
-* [GenericMod] (https://github.com/christheboss894/Mods)
-=======
+
 [//]: <> (Keep alphabetical please.)
 
 * [Auto-Close-Doors](https://github.com/Synthlight/Volcanoids-Auto-Close-Doors)
