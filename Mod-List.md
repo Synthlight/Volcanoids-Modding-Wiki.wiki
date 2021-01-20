@@ -13,4 +13,3 @@
   - The Unlocked Version of The Questing Update that builds a whole new system of progression into Volcanoids.
 * [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
   - A Mod that redoes the tech tree and questing for Volcanoids.
->>>>>>> c7868bb53b2e576af1965c6a994abdd437087902
