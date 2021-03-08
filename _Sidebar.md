@@ -19,5 +19,5 @@ Item/Recipe Info
 Quest/Event Info
 ---
 
-  - [[Editing Quests]]
   - [[Quest List and Order]]
+  - [[Editing Quests]]
