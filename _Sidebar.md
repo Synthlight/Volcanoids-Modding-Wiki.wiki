@@ -21,4 +21,4 @@ Quest/Event Info
 ---
 
   - [[Editing Quests]]
-  - [[Quest List and Info]]
+  - [[Quest List and Order]]
