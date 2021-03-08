@@ -1,7 +1,6 @@
 - [[Home]]
 - [[Mod List]]
 - [[Artistic Design in Modding]]
-- [[Editing Quests]]
 
 ID/GUIDs
 ---
