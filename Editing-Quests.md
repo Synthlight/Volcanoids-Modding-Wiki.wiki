@@ -40,6 +40,7 @@ Change the existing quests (the `oldQuests` parameter) as you wish and return th
 
         private Quest[] CreateNewQuestArray(Quest[] oldQuests) {
             // TODO: Return your altered quest array here.
+            // NOTE: You can make this void and just set the array, It works in either way, Returning however is useful in some cases.
             throw new NotImplementedException();
         }
 ```
