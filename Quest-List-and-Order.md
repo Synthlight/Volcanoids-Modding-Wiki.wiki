@@ -1,1 +1,6 @@
-## This Page has EVERY Quest in Volcanoids as of the version listed above, This list will be updated as the game is updated.
+For Volcanoids v1.24.471.0
+---
+Quick Note, Anything with an E before it such as `E01_TalkToCaptain` is an event, not a quest, *DO NOT TOUCH THESE*
+
+List of Quests/Events
+---
