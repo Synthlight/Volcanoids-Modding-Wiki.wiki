@@ -16,3 +16,9 @@ Item/Recipe Info
 
   - [[Item Stack Sizes]]
   - [[Recipe Production Times]]
+
+Quest/Event Info
+---
+
+  - [[Editing Quests]]
+  - [[Quest List and Info]]
