@@ -32,6 +32,7 @@ namespace Mod {
         private static readonly FieldInfo LOCALIZED_UI_TEXT_M_TEXT = typeof(LocalizedUiText).GetField("m_text", BindingFlags.NonPublic | BindingFlags.Instance);
         private static readonly FieldInfo LOCALIZED_TEXT_M_TEXT    = typeof(LocalizedText).GetField("m_id", BindingFlags.NonPublic | BindingFlags.Instance);
 
+        // Also sets the `m_id` to `.` so it doesn't get overwritten.
         public static void SetText(this LocalizedUiText localizedUiText, string newText) {
             var mText = (TMP_Text) LOCALIZED_UI_TEXT_M_TEXT.GetValue(localizedUiText);
             if (mText == null) {
