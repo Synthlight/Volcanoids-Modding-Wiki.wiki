@@ -21,3 +21,4 @@ Quest/Event Info
 
   - [[Quest List and Order]]
   - [[Editing Quests]]
+  - [[Changing Station UI Text]]
