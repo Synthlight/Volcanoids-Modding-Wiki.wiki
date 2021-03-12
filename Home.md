@@ -7,6 +7,8 @@ Making and adding content with Unity: https://steamcommunity.com/sharedfiles/fil
 
 Designing and Modeling Content for Mods: https://github.com/Synthlight/Volcanoids-Modding-Wiki/wiki/Artistic-Design-in-Modding
 
+How to create a game ready weapon model: https://www.youtube.com/watch?v=wJ-Opn9ETC4
+
 Installing Mods:
 ---
 
