@@ -14,3 +14,5 @@
   - The Unlocked Version of The Questing Update that builds a whole new system of progression into Volcanoids.
 * [Questing Update](https://melodicalbuild.me/mods/questing) ([GitHub](https://github.com/MelodicAlbuild/QuestingUpdate))
   - A Mod that redoes the tech tree and questing for Volcanoids.
+* [Show Recipe Input Available Item Counts](https://github.com/Synthlight/Volcanoids-Recipe-Available-Input-Count)
+  - Shows the count of available resources in the recipe input list. (Stations **ONLY**.)
