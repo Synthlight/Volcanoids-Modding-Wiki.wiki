@@ -9,7 +9,7 @@
 * [Decal Loader](https://github.com/VolcanoidsModding/DecalMod)
   - Load your own images as decals.
 * [GenericMod](https://steamcommunity.com/sharedfiles/filedetails/?id=2228684244) ([GitHub](https://github.com/christheboss894/Mods)) ([Nexus](https://www.nexusmods.com/volcanoids/mods/2))
-  - "Adds fourth/fifth/sixth tier core/drill/hull/engine" (along with other higher tier stuff). Keeps cogs spawning post-game.
+  - "Adds fourth/fifth/sixth tier core/hull/engine" (along with other higher tier stuff). Keeps cogs spawning post-game.
 * [GMod](https://github.com/Synthlight/Volcanoids-GMod)
   - Configurable multipliers for various Volc things. (e.g. core slots, segment limit, power/s)
 * [Half Production Time](https://github.com/christheboss894/HalfProductionTime)
