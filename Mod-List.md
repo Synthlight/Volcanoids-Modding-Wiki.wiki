@@ -1,3 +1,5 @@
+# Archived. Go to https://modding.volcanoids.com/
+
 [//]: <> (Keep alphabetical please.)
 
 * [Auto-Close-Doors](https://github.com/Synthlight/Volcanoids-Auto-Close-Doors)
